@@ -1,52 +1,52 @@
 name,family,tier,status,retrieved,accepted,pages,duration_ms,error,note
-Job Bank: Federal government student and internship roles,government_canada,core,empty,0,0,1,3531,,HTML fallback
-Job Bank: All Canadian student jobs — broad scan,government_canada,core,success,75,20,3,1788,,HTML fallback
-Job Bank: Business and operations student roles,government_canada,core,success,2,2,2,4296,,HTML fallback
-Job Bank: Finance and banking student roles,government_canada,core,empty,0,0,1,3487,,HTML fallback
-Job Bank: Accounting and tax student roles,government_canada,standard,success,1,1,2,4302,,HTML fallback
-Job Bank: Legal and law student roles,government_canada,core,empty,0,0,1,3312,,HTML fallback
-Job Bank: Compliance and regulatory student roles,government_canada,core,empty,0,0,1,3427,,HTML fallback
-Job Bank: Policy and public administration student roles,government_canada,core,success,2,2,2,4302,,HTML fallback
-Job Bank: Audit and controls student roles,government_canada,standard,empty,0,0,1,3425,,HTML fallback
-Job Bank: Communications and public affairs student roles,government_canada,standard,empty,0,0,1,3705,,HTML fallback
-Job Bank: Marketing and commercial student roles,government_canada,standard,empty,0,0,1,3704,,HTML fallback
-Job Bank: Data and business analytics student roles,government_canada,standard,empty,0,0,1,3384,,HTML fallback
-Job Bank: Human resources student roles,government_canada,standard,success,2,2,2,4088,,HTML fallback
-Job Bank: Procurement and contracts student roles,government_canada,standard,empty,0,0,1,3438,,HTML fallback
-Job Bank: Administration and program support student roles,government_canada,standard,success,9,9,2,4237,,HTML fallback
-Job Bank: Insurance and risk student roles,government_canada,standard,empty,0,0,1,3793,,HTML fallback
-Job Bank: Federal government internships,government_canada,core,empty,0,0,1,3266,,HTML fallback
-Job Bank: Federal government co-op roles,government_canada,core,empty,0,0,1,3793,,HTML fallback
-Job Bank: Federal government legal roles for students,government_canada,standard,success,1,1,2,3769,,HTML fallback
-Job Bank: Federal government policy roles for students,government_canada,standard,success,1,1,2,3851,,HTML fallback
-Job Bank: Federal government finance roles for students,government_canada,standard,success,1,1,2,4195,,HTML fallback
-Job Bank: Federal government compliance roles for students,government_canada,standard,success,1,1,2,3664,,HTML fallback
-Job Bank: Federal government communications roles for students,government_canada,standard,empty,0,0,1,3548,,HTML fallback
-Job Bank: Canada Summer Jobs — business,government_canada,standard,empty,0,0,1,780,,HTML fallback
-Job Bank: Canada Summer Jobs — administration,government_canada,standard,empty,0,0,1,643,,HTML fallback
-Job Bank: Canada Summer Jobs — finance,government_canada,standard,empty,0,0,1,705,,HTML fallback
-Job Bank: Canada Summer Jobs — legal,government_canada,standard,empty,0,0,1,721,,HTML fallback
-Job Bank: Canada Summer Jobs — marketing and communications,government_canada,standard,empty,0,0,1,766,,HTML fallback
-GC program: Federal Student Work Experience Program (FSWEP),government_canada,core,error,0,0,0,49542,"ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/public-service-commission/jobs/services/recruitment/students/federal-student-work-program.html (Caused by ReadTimeoutError(""HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)""))",
-GC program: Research Affiliate Program,government_canada,core,error,0,0,0,49450,"ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/public-service-commission/jobs/services/recruitment/students/research-affiliate-program.html (Caused by ReadTimeoutError(""HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)""))",
-GC program: Post-Secondary Co-op/Internship Program,government_canada,core,error,0,0,0,49584,"ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/public-service-commission/jobs/services/recruitment/students/coop-internship.html (Caused by ReadTimeoutError(""HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)""))",
-GC program: Government of Canada Youth and Student Employment Hub,government_canada,core,error,0,0,0,49463,"ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/services/jobs/youth.html (Caused by ReadTimeoutError(""HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)""))",
-GC program: Student Border Services Officer — Summer 2027,government_canada,core,success,1,1,1,438,,
-GC program: Parks Canada Student and Youth Employment,government_canada,standard,success,1,1,1,591,,
-GC program: CRA Student and Graduate Hiring,government_canada,standard,error,0,0,0,49446,"ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/revenue-agency/corporate/careers-cra/browse-job-types/student-graduate-hiring.html (Caused by ReadTimeoutError(""HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)""))",
-GC program: NRC Student Employment Program,government_canada,standard,error,0,0,0,127,HTTPError: 403 Client Error: Forbidden for url: https://nrc.canada.ca/en/corporate/careers/nrc-student-employment-program,
-GC program: CFIA Student Opportunities,government_canada,standard,success,1,1,1,389,,
-GC program: Student Work Placement Program,government_canada,standard,error,0,0,0,49479,"ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/employment-social-development/services/student-work-placements-wage-subsidies.html (Caused by ReadTimeoutError(""HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)""))",
-GC program: Bank of Canada Students and Recent Graduates,government_canada,standard,error,0,0,0,171,HTTPError: 403 Client Error: Forbidden for url: https://www.bankofcanada.ca/careers/students-and-recent-graduates/,
-GC program: House of Commons Student Employment Program,government_canada,standard,success,1,1,1,511,,
-GC program: Parliamentary Guide Program — Fall-Winter 2026–2027,government_canada,core,error,0,0,0,467,RefreshError: Program page loaded but required identifying text was absent,
-GC program: Senate of Canada Student Employment Program,government_canada,core,success,1,1,1,495,,
-GC program: Legal Excellence Program — Law Student and Articling Recruitment,government_canada,core,success,1,1,1,380,,
-GC program: BC Public Service Co-op Employment Program,government_canada,standard,success,1,1,1,16480,,
-GC program: BC Public Service Student Employment Program,government_canada,standard,success,1,1,1,355,,
-GC program: Alberta Public Service Student Opportunities and Internships,government_canada,standard,success,1,1,1,111,,
-GC program: Quebec Public Service Student Jobs and Internships,government_canada,standard,success,1,1,1,318,,
-GC program: Inshore Rescue Boat Student Program — Summer 2027,government_canada,core,error,0,0,0,49504,"ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/canadian-coast-guard/services/search-rescue/inshore-rescue-boat-service/apply-student-program-how.html (Caused by ReadTimeoutError(""HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)""))",
+Job Bank: Federal government student and internship roles,government_canada,core,empty,0,0,1,4136,,HTML fallback
+Job Bank: All Canadian student jobs — broad scan,government_canada,core,success,125,31,5,3620,,HTML fallback
+Job Bank: Business and operations student roles,government_canada,core,success,2,2,2,4991,,HTML fallback
+Job Bank: Finance and banking student roles,government_canada,core,success,1,1,2,5016,,HTML fallback
+Job Bank: Accounting and tax student roles,government_canada,standard,success,2,2,2,4776,,HTML fallback
+Job Bank: Legal and law student roles,government_canada,core,empty,0,0,1,4012,,HTML fallback
+Job Bank: Compliance and regulatory student roles,government_canada,core,empty,0,0,1,4019,,HTML fallback
+Job Bank: Policy and public administration student roles,government_canada,core,success,2,2,2,4722,,HTML fallback
+Job Bank: Audit and controls student roles,government_canada,standard,empty,0,0,1,3662,,HTML fallback
+Job Bank: Communications and public affairs student roles,government_canada,standard,empty,0,0,1,4247,,HTML fallback
+Job Bank: Marketing and commercial student roles,government_canada,standard,empty,0,0,1,4153,,HTML fallback
+Job Bank: Data and business analytics student roles,government_canada,standard,empty,0,0,1,3737,,HTML fallback
+Job Bank: Human resources student roles,government_canada,standard,success,2,2,2,4904,,HTML fallback
+Job Bank: Procurement and contracts student roles,government_canada,standard,empty,0,0,1,3820,,HTML fallback
+Job Bank: Administration and program support student roles,government_canada,standard,success,9,9,2,4680,,HTML fallback
+Job Bank: Insurance and risk student roles,government_canada,standard,empty,0,0,1,4320,,HTML fallback
+Job Bank: Federal government internships,government_canada,core,empty,0,0,1,3999,,HTML fallback
+Job Bank: Federal government co-op roles,government_canada,core,empty,0,0,1,4448,,HTML fallback
+Job Bank: Federal government legal roles for students,government_canada,standard,success,1,1,2,8280,,HTML fallback
+Job Bank: Federal government policy roles for students,government_canada,standard,success,1,1,2,7614,,HTML fallback
+Job Bank: Federal government finance roles for students,government_canada,standard,success,1,1,2,4982,,HTML fallback
+Job Bank: Federal government compliance roles for students,government_canada,standard,success,1,1,2,5436,,HTML fallback
+Job Bank: Federal government communications roles for students,government_canada,standard,empty,0,0,1,4347,,HTML fallback
+Job Bank: Canada Summer Jobs — business,government_canada,standard,empty,0,0,1,1310,,HTML fallback
+Job Bank: Canada Summer Jobs — administration,government_canada,standard,empty,0,0,1,1131,,HTML fallback
+Job Bank: Canada Summer Jobs — finance,government_canada,standard,empty,0,0,1,1026,,HTML fallback
+Job Bank: Canada Summer Jobs — legal,government_canada,standard,empty,0,0,1,1168,,HTML fallback
+Job Bank: Canada Summer Jobs — marketing and communications,government_canada,standard,empty,0,0,1,1290,,HTML fallback
+GC program: Federal Student Work Experience Program (FSWEP),government_canada,core,error,0,0,0,49379,"ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/public-service-commission/jobs/services/recruitment/students/federal-student-work-program.html (Caused by ReadTimeoutError(""HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)""))",
+GC program: Research Affiliate Program,government_canada,core,error,0,0,0,49316,"ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/public-service-commission/jobs/services/recruitment/students/research-affiliate-program.html (Caused by ReadTimeoutError(""HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)""))",
+GC program: Post-Secondary Co-op/Internship Program,government_canada,core,error,0,0,0,49458,"ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/public-service-commission/jobs/services/recruitment/students/coop-internship.html (Caused by ReadTimeoutError(""HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)""))",
+GC program: Government of Canada Youth and Student Employment Hub,government_canada,core,error,0,0,0,49406,"ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/services/jobs/youth.html (Caused by ReadTimeoutError(""HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)""))",
+GC program: Student Border Services Officer — Summer 2027,government_canada,core,success,1,1,1,429,,
+GC program: Parks Canada Student and Youth Employment,government_canada,standard,success,1,1,1,484,,
+GC program: CRA Student and Graduate Hiring,government_canada,standard,error,0,0,0,49366,"ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/revenue-agency/corporate/careers-cra/browse-job-types/student-graduate-hiring.html (Caused by ReadTimeoutError(""HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)""))",
+GC program: NRC Student Employment Program,government_canada,standard,error,0,0,0,157,HTTPError: 403 Client Error: Forbidden for url: https://nrc.canada.ca/en/corporate/careers/nrc-student-employment-program,
+GC program: CFIA Student Opportunities,government_canada,standard,success,1,1,1,384,,
+GC program: Student Work Placement Program,government_canada,standard,error,0,0,0,49395,"ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/employment-social-development/services/student-work-placements-wage-subsidies.html (Caused by ReadTimeoutError(""HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)""))",
+GC program: Bank of Canada Students and Recent Graduates,government_canada,standard,error,0,0,0,134,HTTPError: 403 Client Error: Forbidden for url: https://www.bankofcanada.ca/careers/students-and-recent-graduates/,
+GC program: House of Commons Student Employment Program,government_canada,standard,success,1,1,1,675,,
+GC program: Parliamentary Guide Program — Fall-Winter 2026–2027,government_canada,core,error,0,0,0,545,RefreshError: Program page loaded but required identifying text was absent,
+GC program: Senate of Canada Student Employment Program,government_canada,core,success,1,1,1,662,,
+GC program: Legal Excellence Program — Law Student and Articling Recruitment,government_canada,core,success,1,1,1,361,,
+GC program: BC Public Service Co-op Employment Program,government_canada,standard,success,1,1,1,371,,
+GC program: BC Public Service Student Employment Program,government_canada,standard,success,1,1,1,843,,
+GC program: Alberta Public Service Student Opportunities and Internships,government_canada,standard,success,1,1,1,322,,
+GC program: Quebec Public Service Student Jobs and Internships,government_canada,standard,success,1,1,1,135,,
+GC program: Inshore Rescue Boat Student Program — Summer 2027,government_canada,core,error,0,0,0,49377,"ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/canadian-coast-guard/services/search-rescue/inshore-rescue-boat-service/apply-student-program-how.html (Caused by ReadTimeoutError(""HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)""))",
 Adzuna CA: audit intern,adzuna,optional,skipped,0,0,0,0,,Set ADZUNA_APP_ID and ADZUNA_APP_KEY repository secrets
 Adzuna CA: business intern,adzuna,optional,skipped,0,0,0,0,,Set ADZUNA_APP_ID and ADZUNA_APP_KEY repository secrets
 Adzuna CA: compliance intern,adzuna,optional,skipped,0,0,0,0,,Set ADZUNA_APP_ID and ADZUNA_APP_KEY repository secrets
@@ -67,22 +67,22 @@ Adzuna US: human resources intern,adzuna,optional,skipped,0,0,0,0,,Set ADZUNA_AP
 Adzuna US: legal intern,adzuna,optional,skipped,0,0,0,0,,Set ADZUNA_APP_ID and ADZUNA_APP_KEY repository secrets
 Adzuna US: marketing intern,adzuna,optional,skipped,0,0,0,0,,Set ADZUNA_APP_ID and ADZUNA_APP_KEY repository secrets
 Adzuna US: policy intern,adzuna,optional,skipped,0,0,0,0,,Set ADZUNA_APP_ID and ADZUNA_APP_KEY repository secrets
-Ashby: 1Password,ashby,standard,success,72,65,1,543,,
-Ashby: Anthropic,ashby,standard,error,0,0,0,145,HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/anthropic,
-Ashby: Brex,ashby,standard,error,0,0,0,91,HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/brex,
-Ashby: Deel,ashby,standard,empty,0,0,1,114,,
-Ashby: Etched,ashby,standard,success,119,55,1,617,,
-Ashby: Glean,ashby,standard,error,0,0,0,82,HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/glean,
-Ashby: Harvey,ashby,standard,success,366,130,1,1710,,
-Ashby: Intercom,ashby,standard,error,0,0,0,62,HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/intercom,
-Ashby: Linear,ashby,standard,empty,30,0,1,818,,
-Ashby: Notion,ashby,standard,success,177,22,1,2321,,
-Ashby: OpenAI,ashby,standard,success,884,318,1,5292,,
-Ashby: Perplexity,ashby,standard,success,143,45,1,1395,,
-Ashby: Ramp,ashby,standard,success,185,66,1,2558,,
-Ashby: Remote,ashby,standard,error,0,0,0,100,HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/remote,
-Ashby: Replit,ashby,standard,success,38,15,1,670,,
-Ashby: Watershed,ashby,standard,success,44,12,1,515,,
+Ashby: 1Password,ashby,standard,success,72,65,1,1014,,
+Ashby: Anthropic,ashby,standard,error,0,0,0,165,HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/anthropic,
+Ashby: Brex,ashby,standard,error,0,0,0,177,HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/brex,
+Ashby: Deel,ashby,standard,empty,0,0,1,159,,
+Ashby: Etched,ashby,standard,success,119,55,1,803,,
+Ashby: Glean,ashby,standard,error,0,0,0,84,HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/glean,
+Ashby: Harvey,ashby,standard,success,367,130,1,4153,,
+Ashby: Intercom,ashby,standard,error,0,0,0,166,HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/intercom,
+Ashby: Linear,ashby,standard,empty,30,0,1,799,,
+Ashby: Notion,ashby,standard,success,177,22,1,2383,,
+Ashby: OpenAI,ashby,standard,success,884,318,1,8481,,
+Ashby: Perplexity,ashby,standard,success,143,45,1,1081,,
+Ashby: Ramp,ashby,standard,success,185,66,1,2346,,
+Ashby: Remote,ashby,standard,error,0,0,0,200,HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/remote,
+Ashby: Replit,ashby,standard,success,38,15,1,1384,,
+Ashby: Watershed,ashby,standard,success,44,12,1,228,,
 CareerOneStop: audit intern,careeronestop,optional,skipped,0,0,0,0,,Set CAREERONESTOP_TOKEN and CAREERONESTOP_USER_ID repository secrets
 CareerOneStop: business intern,careeronestop,optional,skipped,0,0,0,0,,Set CAREERONESTOP_TOKEN and CAREERONESTOP_USER_ID repository secrets
 CareerOneStop: compliance intern,careeronestop,optional,skipped,0,0,0,0,,Set CAREERONESTOP_TOKEN and CAREERONESTOP_USER_ID repository secrets
@@ -93,11 +93,11 @@ CareerOneStop: human resources intern,careeronestop,optional,skipped,0,0,0,0,,Se
 CareerOneStop: legal intern,careeronestop,optional,skipped,0,0,0,0,,Set CAREERONESTOP_TOKEN and CAREERONESTOP_USER_ID repository secrets
 CareerOneStop: marketing intern,careeronestop,optional,skipped,0,0,0,0,,Set CAREERONESTOP_TOKEN and CAREERONESTOP_USER_ID repository secrets
 CareerOneStop: policy intern,careeronestop,optional,skipped,0,0,0,0,,Set CAREERONESTOP_TOKEN and CAREERONESTOP_USER_ID repository secrets
-RSS: CivicJobs.ca — Canadian municipal and public-sector jobs,civicjobs,standard,success,455,1,1,219,,
-U.S. program: Bureau of Competition Legal Internships,government_us,standard,error,0,0,0,105,HTTPError: 404 Client Error: Not Found for url: https://www.ftc.gov/about-ftc/bureaus-offices/bureau-competition/careers-bureau-competition/legal-internships,
-U.S. program: Pathways Internship Program,government_us,core,success,1,1,1,269,,
-U.S. program: Student Internship Program,government_us,standard,error,0,0,0,84,HTTPError: 403 Client Error: Forbidden for url: https://careers.state.gov/interns-fellows/student-internship-program/,
-U.S. program: Volunteer Legal Internships,government_us,standard,success,1,1,1,145,,
+RSS: CivicJobs.ca — Canadian municipal and public-sector jobs,civicjobs,standard,success,449,1,1,479,,
+U.S. program: Bureau of Competition Legal Internships,government_us,standard,error,0,0,0,96,HTTPError: 404 Client Error: Not Found for url: https://www.ftc.gov/about-ftc/bureaus-offices/bureau-competition/careers-bureau-competition/legal-internships,
+U.S. program: Pathways Internship Program,government_us,core,success,1,1,1,198,,
+U.S. program: Student Internship Program,government_us,standard,error,0,0,0,100,HTTPError: 403 Client Error: Forbidden for url: https://careers.state.gov/interns-fellows/student-internship-program/,
+U.S. program: Volunteer Legal Internships,government_us,standard,success,1,1,1,133,,
 USAJOBS: audit intern,government_us,optional,skipped,0,0,0,0,,Set USAJOBS_API_KEY and USAJOBS_EMAIL repository secrets
 USAJOBS: business intern,government_us,optional,skipped,0,0,0,0,,Set USAJOBS_API_KEY and USAJOBS_EMAIL repository secrets
 USAJOBS: compliance intern,government_us,optional,skipped,0,0,0,0,,Set USAJOBS_API_KEY and USAJOBS_EMAIL repository secrets
@@ -111,41 +111,41 @@ USAJOBS: pathways intern,government_us,optional,skipped,0,0,0,0,,Set USAJOBS_API
 USAJOBS: policy intern,government_us,optional,skipped,0,0,0,0,,Set USAJOBS_API_KEY and USAJOBS_EMAIL repository secrets
 USAJOBS: program analyst intern,government_us,optional,skipped,0,0,0,0,,Set USAJOBS_API_KEY and USAJOBS_EMAIL repository secrets
 USAJOBS: public affairs intern,government_us,optional,skipped,0,0,0,0,,Set USAJOBS_API_KEY and USAJOBS_EMAIL repository secrets
-USAJOBS: student trainee,government_us,optional,skipped,0,0,0,1,,Set USAJOBS_API_KEY and USAJOBS_EMAIL repository secrets
-Greenhouse: Affirm,greenhouse,standard,success,226,26,1,1172,,
-Greenhouse: Airbnb,greenhouse,standard,success,191,109,1,1848,,
-Greenhouse: ApplyBoard,greenhouse,standard,error,0,0,0,228,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/applyboard/jobs?content=true,
-Greenhouse: Asana,greenhouse,standard,success,111,8,1,400,,
-Greenhouse: Clio,greenhouse,standard,error,0,0,0,72,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/clio/jobs?content=true,
-Greenhouse: Cloudflare,greenhouse,standard,empty,539,0,1,1101,,
-Greenhouse: Cohere,greenhouse,standard,error,0,0,0,168,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/cohere/jobs?content=true,
-Greenhouse: Coinbase,greenhouse,standard,success,259,60,1,652,,
-"Greenhouse: Connor, Clark & Lunn Financial Group",greenhouse,standard,success,65,45,1,396,,
-Greenhouse: CrowdStrike,greenhouse,standard,error,0,0,0,206,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/crowdstrike/jobs?content=true,
-Greenhouse: Datadog,greenhouse,standard,success,392,133,1,3218,,
-Greenhouse: DoorDash,greenhouse,standard,success,401,106,1,4129,,
-Greenhouse: Dropbox,greenhouse,standard,success,78,9,1,1391,,
-Greenhouse: Eulerity,greenhouse,standard,success,12,7,1,348,,
-Greenhouse: Flow Traders,greenhouse,standard,success,45,31,1,554,,
-Greenhouse: Gotion,greenhouse,standard,success,129,63,1,2176,,
-Greenhouse: Instacart,greenhouse,standard,success,104,33,1,715,,
-Greenhouse: Lyft,greenhouse,standard,success,147,65,1,593,,
-Greenhouse: MongoDB,greenhouse,standard,success,432,51,1,3195,,
-Greenhouse: Okta,greenhouse,standard,success,360,52,1,2905,,
-Greenhouse: Per Scholas,greenhouse,standard,success,31,31,1,780,,
-Greenhouse: Pinterest,greenhouse,standard,success,145,46,1,1611,,
-Greenhouse: Plaid,greenhouse,standard,error,0,0,0,197,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/plaid/jobs?content=true,
-Greenhouse: Point72,greenhouse,standard,success,206,84,1,2210,,
-Greenhouse: PointClickCare,greenhouse,standard,error,0,0,0,166,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/pointclickcare/jobs?content=true,
-Greenhouse: Reddit,greenhouse,standard,success,171,85,1,1704,,
-Greenhouse: Robinhood,greenhouse,standard,success,181,66,1,827,,
-Greenhouse: Rocket Lab,greenhouse,standard,success,544,484,1,5627,,
-Greenhouse: StackAdapt,greenhouse,standard,success,75,27,1,1203,,
-Greenhouse: Stripe,greenhouse,standard,success,750,234,1,2707,,
-Greenhouse: The Trade Desk,greenhouse,standard,success,143,122,1,2175,,
-Greenhouse: Two Sigma,greenhouse,standard,error,0,0,0,157,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/twosigma/jobs?content=true,
-Greenhouse: Walleye Capital,greenhouse,standard,empty,0,0,1,136,,
-Greenhouse: Wealthsimple,greenhouse,standard,error,0,0,0,105,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/wealthsimple/jobs?content=true,
+USAJOBS: student trainee,government_us,optional,skipped,0,0,0,0,,Set USAJOBS_API_KEY and USAJOBS_EMAIL repository secrets
+Greenhouse: Affirm,greenhouse,standard,success,226,26,1,455,,
+Greenhouse: Airbnb,greenhouse,standard,success,191,109,1,2694,,
+Greenhouse: ApplyBoard,greenhouse,standard,error,0,0,0,127,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/applyboard/jobs?content=true,
+Greenhouse: Asana,greenhouse,standard,success,111,8,1,421,,
+Greenhouse: Clio,greenhouse,standard,error,0,0,0,98,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/clio/jobs?content=true,
+Greenhouse: Cloudflare,greenhouse,standard,empty,540,0,1,1225,,
+Greenhouse: Cohere,greenhouse,standard,error,0,0,0,162,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/cohere/jobs?content=true,
+Greenhouse: Coinbase,greenhouse,standard,success,259,60,1,1773,,
+"Greenhouse: Connor, Clark & Lunn Financial Group",greenhouse,standard,success,65,45,1,238,,
+Greenhouse: CrowdStrike,greenhouse,standard,error,0,0,0,144,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/crowdstrike/jobs?content=true,
+Greenhouse: Datadog,greenhouse,standard,success,392,133,1,4430,,
+Greenhouse: DoorDash,greenhouse,standard,success,402,106,1,4314,,
+Greenhouse: Dropbox,greenhouse,standard,success,78,9,1,1887,,
+Greenhouse: Eulerity,greenhouse,standard,success,12,7,1,184,,
+Greenhouse: Flow Traders,greenhouse,standard,success,45,31,1,439,,
+Greenhouse: Gotion,greenhouse,standard,success,129,63,1,1742,,
+Greenhouse: Instacart,greenhouse,standard,success,104,33,1,1627,,
+Greenhouse: Lyft,greenhouse,standard,success,147,65,1,1283,,
+Greenhouse: MongoDB,greenhouse,standard,success,432,51,1,5175,,
+Greenhouse: Okta,greenhouse,standard,success,358,50,1,4376,,
+Greenhouse: Per Scholas,greenhouse,standard,success,31,31,1,838,,
+Greenhouse: Pinterest,greenhouse,standard,success,145,46,1,2268,,
+Greenhouse: Plaid,greenhouse,standard,error,0,0,0,161,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/plaid/jobs?content=true,
+Greenhouse: Point72,greenhouse,standard,success,206,84,1,1172,,
+Greenhouse: PointClickCare,greenhouse,standard,error,0,0,0,85,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/pointclickcare/jobs?content=true,
+Greenhouse: Reddit,greenhouse,standard,success,171,85,1,2927,,
+Greenhouse: Robinhood,greenhouse,standard,success,179,65,1,1426,,
+Greenhouse: Rocket Lab,greenhouse,standard,success,545,485,1,8667,,
+Greenhouse: StackAdapt,greenhouse,standard,success,76,28,1,1054,,
+Greenhouse: Stripe,greenhouse,standard,success,750,234,1,3807,,
+Greenhouse: The Trade Desk,greenhouse,standard,success,143,122,1,2386,,
+Greenhouse: Two Sigma,greenhouse,standard,error,0,0,0,217,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/twosigma/jobs?content=true,
+Greenhouse: Walleye Capital,greenhouse,standard,empty,0,0,1,169,,
+Greenhouse: Wealthsimple,greenhouse,standard,error,0,0,0,139,HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/wealthsimple/jobs?content=true,
 Jooble Canada: business intern,jooble,optional,skipped,0,0,0,0,,Set JOOBLE_API_KEY repository secret
 Jooble Canada: compliance intern,jooble,optional,skipped,0,0,0,0,,Set JOOBLE_API_KEY repository secret
 Jooble Canada: contract intern,jooble,optional,skipped,0,0,0,0,,Set JOOBLE_API_KEY repository secret
@@ -158,69 +158,69 @@ Jooble United States: contract intern,jooble,optional,skipped,0,0,0,0,,Set JOOBL
 Jooble United States: finance intern,jooble,optional,skipped,0,0,0,0,,Set JOOBLE_API_KEY repository secret
 Jooble United States: legal intern,jooble,optional,skipped,0,0,0,0,,Set JOOBLE_API_KEY repository secret
 Jooble United States: policy intern,jooble,optional,skipped,0,0,0,0,,Set JOOBLE_API_KEY repository secret
-Program page: BLG Student Programs,law_firm_programs,standard,success,1,1,1,145,,
-Program page: Bennett Jones Law Student Programs,law_firm_programs,standard,success,1,1,1,588,,
-Program page: Blakes Law Student Programs,law_firm_programs,standard,success,1,1,1,2629,,
-Program page: Blakes Pre-Law Internship Opportunities,law_firm_programs,standard,success,1,1,1,2070,,
-Program page: Dentons Canada Summer and Articling Programs,law_firm_programs,standard,success,1,1,1,1024,,
-Program page: Fasken Law Student Programs,law_firm_programs,standard,error,0,0,0,216,HTTPError: 403 Client Error: Forbidden for url: https://www.fasken.com/en/careers,
-Program page: Gowling WLG Canada Student Programs,law_firm_programs,standard,success,1,1,1,548,,
-Program page: McCarthy Tétrault Student Programs,law_firm_programs,standard,error,0,0,0,3866,"RetryError: HTTPSConnectionPool(host='www.mccarthy.ca', port=443): Max retries exceeded with url: /en/careers/students (Caused by ResponseError('too many 429 error responses'))",
-Program page: Norton Rose Fulbright Canada Student Programs,law_firm_programs,standard,success,1,1,1,547,,
-Program page: Osler Law Student Programs,law_firm_programs,standard,success,1,1,1,412,,
-Program page: Stikeman Elliott Law Student Programs,law_firm_programs,standard,success,1,1,1,1724,,
-Program page: Torys Student Program,law_firm_programs,standard,success,1,1,1,1001,,
-Lever: Anduril Industries,lever,standard,error,0,0,0,829,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/anduril?mode=json,
-Lever: Bench Accounting,lever,standard,error,0,0,0,1259,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/bench?mode=json,
-Lever: Canva,lever,standard,error,0,0,0,260,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/canva?mode=json,
-Lever: Chainalysis,lever,standard,error,0,0,0,3529,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/chainalysis?mode=json,
-Lever: FreshBooks,lever,standard,error,0,0,0,121,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/freshbooks?mode=json,
-Lever: Gusto,lever,standard,error,0,0,0,730,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/gusto?mode=json,
-Lever: Highspot,lever,standard,empty,0,0,1,205,,
-Lever: Hootsuite,lever,standard,error,0,0,0,285,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/hootsuite?mode=json,
-Lever: Palantir,lever,standard,success,302,92,1,6680,,
-Lever: Samsara,lever,standard,error,0,0,0,155,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/samsara?mode=json,
-Lever: SeatGeek,lever,standard,error,0,0,0,178,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/seatgeek?mode=json,
-Lever: Upwork,lever,standard,error,0,0,0,325,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/upwork?mode=json,
-Lever: Veeva Systems,lever,standard,success,884,45,1,1150,,
-Lever: Yelp,lever,standard,error,0,0,0,190,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/yelp?mode=json,
-Lever: ecobee,lever,standard,error,0,0,0,531,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/ecobee?mode=json,
-Automated Internship Engine,public_feeds,standard,success,148,148,1,154,,
-Daily Canadian Internship Tracker,public_feeds,standard,empty,0,0,1,108,,
-Zapply Internships 2027,public_feeds,standard,success,179,179,1,173,,
-SmartRecruiters: Bosch,smartrecruiters,standard,success,500,8,5,3280,,
-SmartRecruiters: Experian,smartrecruiters,standard,empty,417,0,5,2438,,
-SmartRecruiters: NBCUniversal,smartrecruiters,standard,success,464,39,5,2718,,
-SmartRecruiters: Publicis Groupe,smartrecruiters,standard,empty,0,0,1,276,,
-SmartRecruiters: ServiceNow,smartrecruiters,standard,empty,0,0,1,321,,
-SmartRecruiters: Sia Partners,smartrecruiters,standard,empty,0,0,1,492,,
-SmartRecruiters: Ubisoft,smartrecruiters,standard,success,240,4,3,970,,
-SmartRecruiters: Visa,smartrecruiters,standard,empty,0,0,1,389,,
-SuccessFactors: Bank of Canada,successfactors,standard,success,34,16,2,947,,
-SuccessFactors: Scotiabank,successfactors,standard,success,42,21,2,967,,
-The Muse internship API,the_muse,standard,error,0,0,0,275,HTTPError: 404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=1&level=Internship,
-Workday: 407 ETR,workday,standard,error,0,0,0,7659,"RetryError: HTTPSConnectionPool(host='407etr.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/407etr/407_ETR_Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
-Workday: ABB,workday,standard,error,0,0,0,5880,"RetryError: HTTPSConnectionPool(host='abb.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/abb/external_career_page/jobs (Caused by ResponseError('too many 429 error responses'))",
-Workday: BMO Campus,workday,standard,error,0,0,0,5823,"RetryError: HTTPSConnectionPool(host='bmo.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/bmo/Campus/jobs (Caused by ResponseError('too many 429 error responses'))",
-Workday: Brookfield,workday,standard,error,0,0,0,3875,"RetryError: HTTPSConnectionPool(host='brookfield.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/brookfield/brookfield/jobs (Caused by ResponseError('too many 429 error responses'))",
-Workday: CIBC Campus,workday,standard,error,0,0,0,5904,"RetryError: HTTPSConnectionPool(host='cibc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/cibc/campus/jobs (Caused by ResponseError('too many 429 error responses'))",
-Workday: CPP Investments,workday,standard,success,65,8,7,3200,,"Targeted Workday queries: intern, student, co-op, summer analyst, summer associate"
-Workday: Comcast,workday,standard,error,0,0,0,3892,"RetryError: HTTPSConnectionPool(host='comcast.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/comcast/Comcast_Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
-Workday: Desjardins,workday,standard,success,253,29,16,8698,,"Targeted Workday queries: intern, student, co-op, summer analyst, summer associate"
-Workday: HARMAN International,workday,standard,error,0,0,0,5899,"RetryError: HTTPSConnectionPool(host='harman.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/harman/HARMAN/jobs (Caused by ResponseError('too many 429 error responses'))",
-Workday: Intact Financial,workday,standard,error,0,0,0,5750,"RetryError: HTTPSConnectionPool(host='intactfc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/intactfc/intactfc/jobs (Caused by ResponseError('too many 429 error responses'))",
-Workday: Interac,workday,standard,error,0,0,0,6160,"RetryError: HTTPSConnectionPool(host='interac.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/interac/Interac/jobs (Caused by ResponseError('too many 429 error responses'))",
-Workday: Manulife,workday,standard,error,0,0,0,6011,"RetryError: HTTPSConnectionPool(host='manulife.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/manulife/MFCJH_Jobs/jobs (Caused by ResponseError('too many 429 error responses'))",
-Workday: Maple Leaf Sports & Entertainment,workday,standard,error,0,0,0,5997,"RetryError: HTTPSConnectionPool(host='mlse.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/mlse/MLSE_Opportunities/jobs (Caused by ResponseError('too many 429 error responses'))",
-Workday: McKesson,workday,standard,error,0,0,0,5813,"RetryError: HTTPSConnectionPool(host='mckesson.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/mckesson/External_Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
-Workday: OLG Student Opportunities,workday,standard,success,6,3,1,3007,,Targeted Workday queries: all jobs
-Workday: OMERS,workday,standard,error,0,0,0,5878,"RetryError: HTTPSConnectionPool(host='omers.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/omers/OMERS_External/jobs (Caused by ResponseError('too many 429 error responses'))",
-Workday: Ontario Teachers' Pension Plan,workday,standard,error,0,0,0,5886,"RetryError: HTTPSConnectionPool(host='otppb.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/otppb/OntarioTeachers_Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
-Workday: PSP Investments,workday,standard,error,0,0,0,5811,"RetryError: HTTPSConnectionPool(host='investpsp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/investpsp/psp_careers/jobs (Caused by ResponseError('too many 429 error responses'))",
-Workday: RBC Early Talent,workday,standard,success,41,8,3,1751,,Targeted Workday queries: all jobs
-Workday: S&P Global,workday,standard,success,1079,155,56,39426,,"Targeted Workday queries: intern, student, co-op, summer analyst, summer associate"
-Workday: Sony,workday,standard,error,0,0,0,4270,"RetryError: HTTPSConnectionPool(host='sonyglobal.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/sonyglobal/SonyGlobalCareers/jobs (Caused by ResponseError('too many 429 error responses'))",
-Workday: Sun Life Campus,workday,standard,error,0,0,0,5882,"RetryError: HTTPSConnectionPool(host='sunlife.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/sunlife/Campus/jobs (Caused by ResponseError('too many 429 error responses'))",
-Workday: TD Bank,workday,standard,error,0,0,0,5774,"RetryError: HTTPSConnectionPool(host='td.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/td/TD_Bank_Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
-Workday: TMX Group,workday,standard,error,0,0,0,5795,"RetryError: HTTPSConnectionPool(host='tmx.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/tmx/TMX_Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
-Workday: Thomson Reuters,workday,standard,error,0,0,0,3857,"RetryError: HTTPSConnectionPool(host='thomsonreuters.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/thomsonreuters/External_Career_Site/jobs (Caused by ResponseError('too many 429 error responses'))",
+Program page: BLG Student Programs,law_firm_programs,standard,success,1,1,1,213,,
+Program page: Bennett Jones Law Student Programs,law_firm_programs,standard,success,1,1,1,764,,
+Program page: Blakes Law Student Programs,law_firm_programs,standard,success,1,1,1,3669,,
+Program page: Blakes Pre-Law Internship Opportunities,law_firm_programs,standard,success,1,1,1,2453,,
+Program page: Dentons Canada Summer and Articling Programs,law_firm_programs,standard,success,1,1,1,1089,,
+Program page: Fasken Law Student Programs,law_firm_programs,standard,error,0,0,0,349,HTTPError: 403 Client Error: Forbidden for url: https://www.fasken.com/en/careers,
+Program page: Gowling WLG Canada Student Programs,law_firm_programs,standard,success,1,1,1,623,,
+Program page: McCarthy Tétrault Student Programs,law_firm_programs,standard,error,0,0,0,3842,"RetryError: HTTPSConnectionPool(host='www.mccarthy.ca', port=443): Max retries exceeded with url: /en/careers/students (Caused by ResponseError('too many 429 error responses'))",
+Program page: Norton Rose Fulbright Canada Student Programs,law_firm_programs,standard,success,1,1,1,285,,
+Program page: Osler Law Student Programs,law_firm_programs,standard,success,1,1,1,384,,
+Program page: Stikeman Elliott Law Student Programs,law_firm_programs,standard,success,1,1,1,962,,
+Program page: Torys Student Program,law_firm_programs,standard,success,1,1,1,441,,
+Lever: Anduril Industries,lever,standard,error,0,0,0,360,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/anduril?mode=json,
+Lever: Bench Accounting,lever,standard,error,0,0,0,237,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/bench?mode=json,
+Lever: Canva,lever,standard,error,0,0,0,228,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/canva?mode=json,
+Lever: Chainalysis,lever,standard,error,0,0,0,473,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/chainalysis?mode=json,
+Lever: FreshBooks,lever,standard,error,0,0,0,231,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/freshbooks?mode=json,
+Lever: Gusto,lever,standard,error,0,0,0,238,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/gusto?mode=json,
+Lever: Highspot,lever,standard,empty,0,0,1,310,,
+Lever: Hootsuite,lever,standard,error,0,0,0,860,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/hootsuite?mode=json,
+Lever: Palantir,lever,standard,success,302,92,1,2514,,
+Lever: Samsara,lever,standard,error,0,0,0,439,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/samsara?mode=json,
+Lever: SeatGeek,lever,standard,error,0,0,0,320,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/seatgeek?mode=json,
+Lever: Upwork,lever,standard,error,0,0,0,215,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/upwork?mode=json,
+Lever: Veeva Systems,lever,standard,success,884,45,1,6385,,
+Lever: Yelp,lever,standard,error,0,0,0,257,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/yelp?mode=json,
+Lever: ecobee,lever,standard,error,0,0,0,230,HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/ecobee?mode=json,
+Automated Internship Engine,public_feeds,standard,success,146,146,1,666,,
+Daily Canadian Internship Tracker,public_feeds,standard,empty,0,0,1,371,,
+Zapply Internships 2027,public_feeds,standard,success,184,184,1,158,,
+SmartRecruiters: Bosch,smartrecruiters,standard,success,500,8,5,3273,,
+SmartRecruiters: Experian,smartrecruiters,standard,empty,417,0,5,2915,,
+SmartRecruiters: NBCUniversal,smartrecruiters,standard,success,464,39,5,3681,,
+SmartRecruiters: Publicis Groupe,smartrecruiters,standard,empty,0,0,1,321,,
+SmartRecruiters: ServiceNow,smartrecruiters,standard,empty,0,0,1,280,,
+SmartRecruiters: Sia Partners,smartrecruiters,standard,empty,0,0,1,293,,
+SmartRecruiters: Ubisoft,smartrecruiters,standard,success,238,9,3,2175,,
+SmartRecruiters: Visa,smartrecruiters,standard,empty,0,0,1,307,,
+SuccessFactors: Bank of Canada,successfactors,standard,success,34,16,2,1092,,
+SuccessFactors: Scotiabank,successfactors,standard,success,36,18,2,923,,
+The Muse internship API,the_muse,standard,error,0,0,0,314,HTTPError: 404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=1&level=Internship,
+Workday: 407 ETR,workday,standard,error,0,0,0,5875,"RetryError: HTTPSConnectionPool(host='407etr.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/407etr/407_ETR_Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: ABB,workday,standard,error,0,0,0,5750,"RetryError: HTTPSConnectionPool(host='abb.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/abb/external_career_page/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: BMO Campus,workday,standard,error,0,0,0,5842,"RetryError: HTTPSConnectionPool(host='bmo.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/bmo/Campus/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: Brookfield,workday,standard,error,0,0,0,3857,"RetryError: HTTPSConnectionPool(host='brookfield.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/brookfield/brookfield/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: CIBC Campus,workday,standard,error,0,0,0,6128,"RetryError: HTTPSConnectionPool(host='cibc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/cibc/campus/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: CPP Investments,workday,standard,success,65,8,7,2803,,"Targeted Workday queries: intern, student, co-op, summer analyst, summer associate"
+Workday: Comcast,workday,standard,error,0,0,0,4351,"RetryError: HTTPSConnectionPool(host='comcast.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/comcast/Comcast_Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: Desjardins,workday,standard,success,253,29,16,8628,,"Targeted Workday queries: intern, student, co-op, summer analyst, summer associate"
+Workday: HARMAN International,workday,standard,error,0,0,0,6141,"RetryError: HTTPSConnectionPool(host='harman.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/harman/HARMAN/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: Intact Financial,workday,standard,error,0,0,0,5841,"RetryError: HTTPSConnectionPool(host='intactfc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/intactfc/intactfc/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: Interac,workday,standard,error,0,0,0,6159,"RetryError: HTTPSConnectionPool(host='interac.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/interac/Interac/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: Manulife,workday,standard,error,0,0,0,5865,"RetryError: HTTPSConnectionPool(host='manulife.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/manulife/MFCJH_Jobs/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: Maple Leaf Sports & Entertainment,workday,standard,error,0,0,0,6149,"RetryError: HTTPSConnectionPool(host='mlse.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/mlse/MLSE_Opportunities/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: McKesson,workday,standard,error,0,0,0,5853,"RetryError: HTTPSConnectionPool(host='mckesson.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/mckesson/External_Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: OLG Student Opportunities,workday,standard,error,0,0,0,5824,"RetryError: HTTPSConnectionPool(host='olg.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/olg/Careers-Students/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: OMERS,workday,standard,error,0,0,0,5876,"RetryError: HTTPSConnectionPool(host='omers.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/omers/OMERS_External/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: Ontario Teachers' Pension Plan,workday,standard,error,0,0,0,5850,"RetryError: HTTPSConnectionPool(host='otppb.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/otppb/OntarioTeachers_Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: PSP Investments,workday,standard,error,0,0,0,5854,"RetryError: HTTPSConnectionPool(host='investpsp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/investpsp/psp_careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: RBC Early Talent,workday,standard,error,0,0,0,5849,"RetryError: HTTPSConnectionPool(host='rbc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/rbc/RBCEARLYTALENT1/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: S&P Global,workday,standard,error,0,0,0,4374,"RetryError: HTTPSConnectionPool(host='spgi.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/spgi/SPGI_Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: Sony,workday,standard,error,0,0,0,4794,"RetryError: HTTPSConnectionPool(host='sonyglobal.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/sonyglobal/SonyGlobalCareers/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: Sun Life Campus,workday,standard,error,0,0,0,5909,"RetryError: HTTPSConnectionPool(host='sunlife.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/sunlife/Campus/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: TD Bank,workday,standard,error,0,0,0,5787,"RetryError: HTTPSConnectionPool(host='td.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/td/TD_Bank_Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: TMX Group,workday,standard,error,0,0,0,5782,"RetryError: HTTPSConnectionPool(host='tmx.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/tmx/TMX_Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
+Workday: Thomson Reuters,workday,standard,error,0,0,0,3998,"RetryError: HTTPSConnectionPool(host='thomsonreuters.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/thomsonreuters/External_Career_Site/jobs (Caused by ResponseError('too many 429 error responses'))",
