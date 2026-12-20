@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T18:20:48Z",
+  "generated_at": "2026-12-20T18:18:43Z",
   "offline": false,
   "publish_blocked": false,
   "block_reasons": [],
   "seed_records": 86,
-  "dynamic_candidates_raw": 3319,
-  "dynamic_candidates_unique": 1750,
-  "total_jobs": 1782,
-  "successful_core_sources": 13,
+  "dynamic_candidates_raw": 3264,
+  "dynamic_candidates_unique": 1718,
+  "total_jobs": 1750,
+  "successful_core_sources": 10,
   "successful_source_families": [
     "ashby",
     "civicjobs",
@@ -23,17 +23,17 @@
   ],
   "job_bank_completed": true,
   "status_counts": {
-    "success": 78,
-    "empty": 28,
+    "success": 71,
+    "empty": 26,
     "skipped": 56,
-    "error": 63
+    "error": 72
   },
   "family_counts": {
     "government_canada": {
       "sources": 48,
-      "retrieved": 168,
-      "accepted": 82,
-      "errors": 10
+      "retrieved": 31,
+      "accepted": 31,
+      "errors": 19
     },
     "adzuna": {
       "sources": 20,
@@ -43,7 +43,7 @@
     },
     "ashby": {
       "sources": 16,
-      "retrieved": 2029,
+      "retrieved": 2025,
       "accepted": 691,
       "errors": 5
     },
@@ -55,7 +55,7 @@
     },
     "civicjobs": {
       "sources": 1,
-      "retrieved": 454,
+      "retrieved": 448,
       "accepted": 2,
       "errors": 0
     },
@@ -67,7 +67,7 @@
     },
     "greenhouse": {
       "sources": 34,
-      "retrieved": 5703,
+      "retrieved": 5700,
       "accepted": 1980,
       "errors": 8
     },
@@ -91,13 +91,13 @@
     },
     "public_feeds": {
       "sources": 3,
-      "retrieved": 303,
-      "accepted": 303,
+      "retrieved": 299,
+      "accepted": 299,
       "errors": 0
     },
     "smartrecruiters": {
       "sources": 8,
-      "retrieved": 1563,
+      "retrieved": 1564,
       "accepted": 35,
       "errors": 0
     },
@@ -129,7 +129,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 16693,
+      "duration_ms": 16269,
       "error": null,
       "note": "HTML fallback"
     },
@@ -137,49 +137,49 @@
       "name": "Job Bank: All Canadian student jobs — broad scan",
       "family": "government_canada",
       "tier": "core",
-      "status": "success",
-      "retrieved": 125,
-      "accepted": 39,
-      "pages": 5,
-      "duration_ms": 3047,
-      "error": null,
-      "note": "HTML fallback"
+      "status": "error",
+      "retrieved": 0,
+      "accepted": 0,
+      "pages": 0,
+      "duration_ms": 59366,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?fjsf=1&sort=D&fage=45&rows=100&page=5 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=16)\"))",
+      "note": null
     },
     {
       "name": "Job Bank: Business and operations student roles",
       "family": "government_canada",
       "tier": "core",
-      "status": "success",
-      "retrieved": 2,
-      "accepted": 2,
-      "pages": 2,
-      "duration_ms": 4604,
-      "error": null,
-      "note": "HTML fallback"
+      "status": "error",
+      "retrieved": 0,
+      "accepted": 0,
+      "pages": 0,
+      "duration_ms": 59009,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?fjsf=1&searchstring=business&sort=D&fage=60&rows=100&page=2 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=16)\"))",
+      "note": null
     },
     {
       "name": "Job Bank: Finance and banking student roles",
       "family": "government_canada",
       "tier": "core",
-      "status": "success",
-      "retrieved": 2,
-      "accepted": 2,
-      "pages": 2,
-      "duration_ms": 9821,
-      "error": null,
-      "note": "HTML fallback"
+      "status": "error",
+      "retrieved": 0,
+      "accepted": 0,
+      "pages": 0,
+      "duration_ms": 93608,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?fjsf=1&searchstring=finance&sort=D&fage=60&rows=100&page=2 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=16)\"))",
+      "note": null
     },
     {
       "name": "Job Bank: Accounting and tax student roles",
       "family": "government_canada",
       "tier": "standard",
-      "status": "success",
-      "retrieved": 2,
-      "accepted": 2,
-      "pages": 2,
-      "duration_ms": 30691,
-      "error": null,
-      "note": "HTML fallback"
+      "status": "error",
+      "retrieved": 0,
+      "accepted": 0,
+      "pages": 0,
+      "duration_ms": 64761,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?fjsf=1&searchstring=accounting&sort=D&fage=60&rows=100&page=2 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=16)\"))",
+      "note": null
     },
     {
       "name": "Job Bank: Legal and law student roles",
@@ -189,7 +189,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 2,
-      "duration_ms": 8672,
+      "duration_ms": 40000,
       "error": null,
       "note": "HTML fallback"
     },
@@ -201,7 +201,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 5581,
+      "duration_ms": 16056,
       "error": null,
       "note": "HTML fallback"
     },
@@ -213,7 +213,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 4549,
+      "duration_ms": 16233,
       "error": null,
       "note": "HTML fallback"
     },
@@ -225,7 +225,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 3300,
+      "duration_ms": 12540,
       "error": null,
       "note": "HTML fallback"
     },
@@ -237,7 +237,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 4221,
+      "duration_ms": 11896,
       "error": null,
       "note": "HTML fallback"
     },
@@ -245,13 +245,13 @@
       "name": "Job Bank: Marketing and commercial student roles",
       "family": "government_canada",
       "tier": "standard",
-      "status": "success",
-      "retrieved": 3,
-      "accepted": 3,
-      "pages": 2,
-      "duration_ms": 4115,
-      "error": null,
-      "note": "HTML fallback"
+      "status": "error",
+      "retrieved": 0,
+      "accepted": 0,
+      "pages": 0,
+      "duration_ms": 64065,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?fjsf=1&searchstring=marketing&sort=D&fage=60&rows=100&page=2 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=16)\"))",
+      "note": null
     },
     {
       "name": "Job Bank: Data and business analytics student roles",
@@ -261,7 +261,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 3990,
+      "duration_ms": 16770,
       "error": null,
       "note": "HTML fallback"
     },
@@ -269,25 +269,25 @@
       "name": "Job Bank: Human resources student roles",
       "family": "government_canada",
       "tier": "standard",
-      "status": "empty",
+      "status": "error",
       "retrieved": 0,
       "accepted": 0,
-      "pages": 1,
-      "duration_ms": 3799,
-      "error": null,
-      "note": "HTML fallback"
+      "pages": 0,
+      "duration_ms": 52093,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?fjsf=1&searchstring=human+resources&sort=D&fage=60&rows=100 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=16)\"))",
+      "note": null
     },
     {
       "name": "Job Bank: Procurement and contracts student roles",
       "family": "government_canada",
       "tier": "standard",
-      "status": "empty",
+      "status": "error",
       "retrieved": 0,
       "accepted": 0,
-      "pages": 1,
-      "duration_ms": 3245,
-      "error": null,
-      "note": "HTML fallback"
+      "pages": 0,
+      "duration_ms": 42142,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?fjsf=1&searchstring=procurement&sort=D&fage=60&rows=100 (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
+      "note": null
     },
     {
       "name": "Job Bank: Administration and program support student roles",
@@ -297,7 +297,7 @@
       "retrieved": 18,
       "accepted": 18,
       "pages": 2,
-      "duration_ms": 4458,
+      "duration_ms": 30893,
       "error": null,
       "note": "HTML fallback"
     },
@@ -305,13 +305,13 @@
       "name": "Job Bank: Insurance and risk student roles",
       "family": "government_canada",
       "tier": "standard",
-      "status": "success",
-      "retrieved": 1,
-      "accepted": 1,
-      "pages": 2,
-      "duration_ms": 14199,
-      "error": null,
-      "note": "HTML fallback"
+      "status": "error",
+      "retrieved": 0,
+      "accepted": 0,
+      "pages": 0,
+      "duration_ms": 37547,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?fjsf=1&searchstring=insurance&sort=D&fage=60&rows=100&page=2 (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))",
+      "note": null
     },
     {
       "name": "Job Bank: Federal government internships",
@@ -321,7 +321,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 4097,
+      "duration_ms": 27467,
       "error": null,
       "note": "HTML fallback"
     },
@@ -333,7 +333,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 3771,
+      "duration_ms": 9442,
       "error": null,
       "note": "HTML fallback"
     },
@@ -345,7 +345,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 4029,
+      "duration_ms": 14211,
       "error": null,
       "note": "HTML fallback"
     },
@@ -357,7 +357,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 3876,
+      "duration_ms": 20705,
       "error": null,
       "note": "HTML fallback"
     },
@@ -369,7 +369,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 2,
-      "duration_ms": 4803,
+      "duration_ms": 16550,
       "error": null,
       "note": "HTML fallback"
     },
@@ -381,7 +381,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 2,
-      "duration_ms": 5366,
+      "duration_ms": 49328,
       "error": null,
       "note": "HTML fallback"
     },
@@ -389,13 +389,13 @@
       "name": "Job Bank: Federal government communications roles for students",
       "family": "government_canada",
       "tier": "standard",
-      "status": "success",
-      "retrieved": 2,
-      "accepted": 2,
-      "pages": 2,
-      "duration_ms": 9149,
-      "error": null,
-      "note": "HTML fallback"
+      "status": "error",
+      "retrieved": 0,
+      "accepted": 0,
+      "pages": 0,
+      "duration_ms": 56778,
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?fet=3&searchstring=communications&sort=D&fage=90&rows=100&page=2 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=16)\"))",
+      "note": null
     },
     {
       "name": "Job Bank: Canada Summer Jobs — business",
@@ -405,7 +405,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 1115,
+      "duration_ms": 7361,
       "error": null,
       "note": "HTML fallback"
     },
@@ -417,7 +417,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 882,
+      "duration_ms": 10906,
       "error": null,
       "note": "HTML fallback"
     },
@@ -429,7 +429,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 968,
+      "duration_ms": 15171,
       "error": null,
       "note": "HTML fallback"
     },
@@ -441,7 +441,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 1801,
+      "duration_ms": 12663,
       "error": null,
       "note": "HTML fallback"
     },
@@ -453,7 +453,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 890,
+      "duration_ms": 10088,
       "error": null,
       "note": "HTML fallback"
     },
@@ -465,7 +465,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 49701,
+      "duration_ms": 49634,
       "error": "ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/public-service-commission/jobs/services/recruitment/students/federal-student-work-program.html (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)\"))",
       "note": null
     },
@@ -477,7 +477,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 49594,
+      "duration_ms": 49545,
       "error": "ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/public-service-commission/jobs/services/recruitment/students/research-affiliate-program.html (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)\"))",
       "note": null
     },
@@ -489,7 +489,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 49786,
+      "duration_ms": 49551,
       "error": "ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/public-service-commission/jobs/services/recruitment/students/coop-internship.html (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)\"))",
       "note": null
     },
@@ -501,7 +501,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 49596,
+      "duration_ms": 49641,
       "error": "ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/services/jobs/youth.html (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)\"))",
       "note": null
     },
@@ -513,7 +513,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 316,
+      "duration_ms": 471,
       "error": null,
       "note": null
     },
@@ -525,7 +525,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 366,
+      "duration_ms": 540,
       "error": null,
       "note": null
     },
@@ -537,7 +537,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 49704,
+      "duration_ms": 49579,
       "error": "ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/revenue-agency/corporate/careers-cra/browse-job-types/student-graduate-hiring.html (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)\"))",
       "note": null
     },
@@ -549,7 +549,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 139,
+      "duration_ms": 53,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://nrc.canada.ca/en/corporate/careers/nrc-student-employment-program",
       "note": null
     },
@@ -561,7 +561,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 469,
+      "duration_ms": 428,
       "error": null,
       "note": null
     },
@@ -573,7 +573,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 49541,
+      "duration_ms": 49593,
       "error": "ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/employment-social-development/services/student-work-placements-wage-subsidies.html (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)\"))",
       "note": null
     },
@@ -585,7 +585,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 175,
+      "duration_ms": 182,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.bankofcanada.ca/careers/students-and-recent-graduates/",
       "note": null
     },
@@ -597,7 +597,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 461,
+      "duration_ms": 659,
       "error": null,
       "note": null
     },
@@ -609,7 +609,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 1109,
+      "duration_ms": 1169,
       "error": "RefreshError: Program page loaded but required identifying text was absent",
       "note": null
     },
@@ -621,7 +621,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 433,
+      "duration_ms": 478,
       "error": null,
       "note": null
     },
@@ -633,7 +633,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 290,
+      "duration_ms": 324,
       "error": null,
       "note": null
     },
@@ -645,7 +645,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 563,
+      "duration_ms": 342,
       "error": null,
       "note": null
     },
@@ -657,7 +657,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 528,
+      "duration_ms": 254,
       "error": null,
       "note": null
     },
@@ -669,7 +669,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 214,
+      "duration_ms": 200,
       "error": null,
       "note": null
     },
@@ -681,7 +681,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 216,
+      "duration_ms": 134,
       "error": null,
       "note": null
     },
@@ -693,7 +693,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 49731,
+      "duration_ms": 49624,
       "error": "ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/canadian-coast-guard/services/search-rescue/inshore-rescue-boat-service/apply-student-program-how.html (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)\"))",
       "note": null
     },
@@ -945,7 +945,7 @@
       "retrieved": 62,
       "accepted": 56,
       "pages": 1,
-      "duration_ms": 3026,
+      "duration_ms": 1097,
       "error": null,
       "note": null
     },
@@ -957,7 +957,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 153,
+      "duration_ms": 88,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/anthropic",
       "note": null
     },
@@ -969,7 +969,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 153,
+      "duration_ms": 108,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/brex",
       "note": null
     },
@@ -981,7 +981,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 138,
+      "duration_ms": 66,
       "error": null,
       "note": null
     },
@@ -993,7 +993,7 @@
       "retrieved": 129,
       "accepted": 57,
       "pages": 1,
-      "duration_ms": 1637,
+      "duration_ms": 2506,
       "error": null,
       "note": null
     },
@@ -1005,7 +1005,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 159,
+      "duration_ms": 188,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/glean",
       "note": null
     },
@@ -1017,7 +1017,7 @@
       "retrieved": 317,
       "accepted": 109,
       "pages": 1,
-      "duration_ms": 4271,
+      "duration_ms": 3261,
       "error": null,
       "note": null
     },
@@ -1029,7 +1029,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 166,
+      "duration_ms": 96,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/intercom",
       "note": null
     },
@@ -1041,7 +1041,7 @@
       "retrieved": 32,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 887,
+      "duration_ms": 595,
       "error": null,
       "note": null
     },
@@ -1050,10 +1050,10 @@
       "family": "ashby",
       "tier": "standard",
       "status": "success",
-      "retrieved": 173,
+      "retrieved": 172,
       "accepted": 21,
       "pages": 1,
-      "duration_ms": 4652,
+      "duration_ms": 1310,
       "error": null,
       "note": null
     },
@@ -1062,10 +1062,10 @@
       "family": "ashby",
       "tier": "standard",
       "status": "success",
-      "retrieved": 907,
+      "retrieved": 904,
       "accepted": 313,
       "pages": 1,
-      "duration_ms": 10570,
+      "duration_ms": 6748,
       "error": null,
       "note": null
     },
@@ -1077,7 +1077,7 @@
       "retrieved": 152,
       "accepted": 47,
       "pages": 1,
-      "duration_ms": 3369,
+      "duration_ms": 769,
       "error": null,
       "note": null
     },
@@ -1089,7 +1089,7 @@
       "retrieved": 183,
       "accepted": 62,
       "pages": 1,
-      "duration_ms": 4691,
+      "duration_ms": 1757,
       "error": null,
       "note": null
     },
@@ -1101,7 +1101,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 180,
+      "duration_ms": 212,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/remote",
       "note": null
     },
@@ -1113,7 +1113,7 @@
       "retrieved": 33,
       "accepted": 14,
       "pages": 1,
-      "duration_ms": 671,
+      "duration_ms": 818,
       "error": null,
       "note": null
     },
@@ -1125,7 +1125,7 @@
       "retrieved": 41,
       "accepted": 12,
       "pages": 1,
-      "duration_ms": 771,
+      "duration_ms": 737,
       "error": null,
       "note": null
     },
@@ -1254,10 +1254,10 @@
       "family": "civicjobs",
       "tier": "standard",
       "status": "success",
-      "retrieved": 454,
+      "retrieved": 448,
       "accepted": 2,
       "pages": 1,
-      "duration_ms": 501,
+      "duration_ms": 649,
       "error": null,
       "note": null
     },
@@ -1269,7 +1269,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 155,
+      "duration_ms": 142,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.ftc.gov/about-ftc/bureaus-offices/bureau-competition/careers-bureau-competition/legal-internships",
       "note": null
     },
@@ -1281,7 +1281,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 293,
+      "duration_ms": 530,
       "error": null,
       "note": null
     },
@@ -1293,7 +1293,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 143,
+      "duration_ms": 62,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://careers.state.gov/interns-fellows/student-internship-program/",
       "note": null
     },
@@ -1305,7 +1305,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 318,
+      "duration_ms": 202,
       "error": null,
       "note": null
     },
@@ -1482,10 +1482,10 @@
       "family": "greenhouse",
       "tier": "standard",
       "status": "success",
-      "retrieved": 219,
+      "retrieved": 218,
       "accepted": 27,
       "pages": 1,
-      "duration_ms": 3316,
+      "duration_ms": 1610,
       "error": null,
       "note": null
     },
@@ -1494,10 +1494,10 @@
       "family": "greenhouse",
       "tier": "standard",
       "status": "success",
-      "retrieved": 189,
-      "accepted": 108,
+      "retrieved": 190,
+      "accepted": 109,
       "pages": 1,
-      "duration_ms": 4121,
+      "duration_ms": 1004,
       "error": null,
       "note": null
     },
@@ -1509,7 +1509,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 150,
+      "duration_ms": 92,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/applyboard/jobs?content=true",
       "note": null
     },
@@ -1521,7 +1521,7 @@
       "retrieved": 116,
       "accepted": 9,
       "pages": 1,
-      "duration_ms": 2975,
+      "duration_ms": 1270,
       "error": null,
       "note": null
     },
@@ -1533,7 +1533,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 150,
+      "duration_ms": 72,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/clio/jobs?content=true",
       "note": null
     },
@@ -1542,10 +1542,10 @@
       "family": "greenhouse",
       "tier": "standard",
       "status": "empty",
-      "retrieved": 561,
+      "retrieved": 560,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 3094,
+      "duration_ms": 1323,
       "error": null,
       "note": null
     },
@@ -1557,7 +1557,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 161,
+      "duration_ms": 83,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/cohere/jobs?content=true",
       "note": null
     },
@@ -1569,7 +1569,7 @@
       "retrieved": 221,
       "accepted": 56,
       "pages": 1,
-      "duration_ms": 2341,
+      "duration_ms": 1923,
       "error": null,
       "note": null
     },
@@ -1581,7 +1581,7 @@
       "retrieved": 69,
       "accepted": 49,
       "pages": 1,
-      "duration_ms": 524,
+      "duration_ms": 235,
       "error": null,
       "note": null
     },
@@ -1593,7 +1593,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 229,
+      "duration_ms": 117,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/crowdstrike/jobs?content=true",
       "note": null
     },
@@ -1605,7 +1605,7 @@
       "retrieved": 392,
       "accepted": 122,
       "pages": 1,
-      "duration_ms": 5554,
+      "duration_ms": 4582,
       "error": null,
       "note": null
     },
@@ -1614,10 +1614,10 @@
       "family": "greenhouse",
       "tier": "standard",
       "status": "success",
-      "retrieved": 389,
-      "accepted": 111,
+      "retrieved": 388,
+      "accepted": 110,
       "pages": 1,
-      "duration_ms": 6929,
+      "duration_ms": 5032,
       "error": null,
       "note": null
     },
@@ -1629,7 +1629,7 @@
       "retrieved": 78,
       "accepted": 11,
       "pages": 1,
-      "duration_ms": 2485,
+      "duration_ms": 702,
       "error": null,
       "note": null
     },
@@ -1641,7 +1641,7 @@
       "retrieved": 13,
       "accepted": 8,
       "pages": 1,
-      "duration_ms": 269,
+      "duration_ms": 291,
       "error": null,
       "note": null
     },
@@ -1653,7 +1653,7 @@
       "retrieved": 43,
       "accepted": 33,
       "pages": 1,
-      "duration_ms": 791,
+      "duration_ms": 289,
       "error": null,
       "note": null
     },
@@ -1665,7 +1665,7 @@
       "retrieved": 137,
       "accepted": 64,
       "pages": 1,
-      "duration_ms": 3086,
+      "duration_ms": 2328,
       "error": null,
       "note": null
     },
@@ -1677,7 +1677,7 @@
       "retrieved": 82,
       "accepted": 30,
       "pages": 1,
-      "duration_ms": 1070,
+      "duration_ms": 1195,
       "error": null,
       "note": null
     },
@@ -1689,7 +1689,7 @@
       "retrieved": 141,
       "accepted": 61,
       "pages": 1,
-      "duration_ms": 2756,
+      "duration_ms": 1504,
       "error": null,
       "note": null
     },
@@ -1701,7 +1701,7 @@
       "retrieved": 455,
       "accepted": 47,
       "pages": 1,
-      "duration_ms": 6268,
+      "duration_ms": 4818,
       "error": null,
       "note": null
     },
@@ -1710,10 +1710,10 @@
       "family": "greenhouse",
       "tier": "standard",
       "status": "success",
-      "retrieved": 331,
-      "accepted": 53,
+      "retrieved": 330,
+      "accepted": 52,
       "pages": 1,
-      "duration_ms": 4877,
+      "duration_ms": 3530,
       "error": null,
       "note": null
     },
@@ -1725,7 +1725,7 @@
       "retrieved": 29,
       "accepted": 29,
       "pages": 1,
-      "duration_ms": 2135,
+      "duration_ms": 987,
       "error": null,
       "note": null
     },
@@ -1737,7 +1737,7 @@
       "retrieved": 129,
       "accepted": 34,
       "pages": 1,
-      "duration_ms": 2911,
+      "duration_ms": 838,
       "error": null,
       "note": null
     },
@@ -1749,7 +1749,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 129,
+      "duration_ms": 170,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/plaid/jobs?content=true",
       "note": null
     },
@@ -1761,7 +1761,7 @@
       "retrieved": 200,
       "accepted": 83,
       "pages": 1,
-      "duration_ms": 1940,
+      "duration_ms": 360,
       "error": null,
       "note": null
     },
@@ -1773,7 +1773,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 146,
+      "duration_ms": 56,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/pointclickcare/jobs?content=true",
       "note": null
     },
@@ -1785,7 +1785,7 @@
       "retrieved": 175,
       "accepted": 88,
       "pages": 1,
-      "duration_ms": 3365,
+      "duration_ms": 1682,
       "error": null,
       "note": null
     },
@@ -1794,10 +1794,10 @@
       "family": "greenhouse",
       "tier": "standard",
       "status": "success",
-      "retrieved": 214,
-      "accepted": 73,
+      "retrieved": 215,
+      "accepted": 74,
       "pages": 1,
-      "duration_ms": 2229,
+      "duration_ms": 2090,
       "error": null,
       "note": null
     },
@@ -1809,7 +1809,7 @@
       "retrieved": 560,
       "accepted": 500,
       "pages": 1,
-      "duration_ms": 8805,
+      "duration_ms": 7645,
       "error": null,
       "note": null
     },
@@ -1821,7 +1821,7 @@
       "retrieved": 65,
       "accepted": 22,
       "pages": 1,
-      "duration_ms": 407,
+      "duration_ms": 1040,
       "error": null,
       "note": null
     },
@@ -1830,10 +1830,10 @@
       "family": "greenhouse",
       "tier": "standard",
       "status": "success",
-      "retrieved": 741,
+      "retrieved": 740,
       "accepted": 232,
       "pages": 1,
-      "duration_ms": 4741,
+      "duration_ms": 4081,
       "error": null,
       "note": null
     },
@@ -1845,7 +1845,7 @@
       "retrieved": 154,
       "accepted": 130,
       "pages": 1,
-      "duration_ms": 4628,
+      "duration_ms": 2232,
       "error": null,
       "note": null
     },
@@ -1857,7 +1857,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 206,
+      "duration_ms": 148,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/twosigma/jobs?content=true",
       "note": null
     },
@@ -1869,7 +1869,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 198,
+      "duration_ms": 77,
       "error": null,
       "note": null
     },
@@ -1881,7 +1881,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 156,
+      "duration_ms": 102,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/wealthsimple/jobs?content=true",
       "note": null
     },
@@ -2037,7 +2037,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 254,
+      "duration_ms": 126,
       "error": null,
       "note": null
     },
@@ -2049,7 +2049,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 1127,
+      "duration_ms": 647,
       "error": null,
       "note": null
     },
@@ -2061,7 +2061,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 455,
+      "duration_ms": 1780,
       "error": null,
       "note": null
     },
@@ -2073,7 +2073,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 1436,
+      "duration_ms": 1559,
       "error": null,
       "note": null
     },
@@ -2085,7 +2085,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 1168,
+      "duration_ms": 811,
       "error": null,
       "note": null
     },
@@ -2097,7 +2097,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 217,
+      "duration_ms": 123,
       "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.fasken.com/en/careers",
       "note": null
     },
@@ -2109,7 +2109,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 824,
+      "duration_ms": 638,
       "error": null,
       "note": null
     },
@@ -2121,7 +2121,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 3929,
+      "duration_ms": 3800,
       "error": "RetryError: HTTPSConnectionPool(host='www.mccarthy.ca', port=443): Max retries exceeded with url: /en/careers/students (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2133,7 +2133,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 269,
+      "duration_ms": 315,
       "error": null,
       "note": null
     },
@@ -2145,7 +2145,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 502,
+      "duration_ms": 225,
       "error": null,
       "note": null
     },
@@ -2157,7 +2157,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 1124,
+      "duration_ms": 1033,
       "error": null,
       "note": null
     },
@@ -2169,7 +2169,7 @@
       "retrieved": 1,
       "accepted": 1,
       "pages": 1,
-      "duration_ms": 363,
+      "duration_ms": 297,
       "error": null,
       "note": null
     },
@@ -2181,7 +2181,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 309,
+      "duration_ms": 66,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/anduril?mode=json",
       "note": null
     },
@@ -2193,7 +2193,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 318,
+      "duration_ms": 102,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/bench?mode=json",
       "note": null
     },
@@ -2205,7 +2205,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 1277,
+      "duration_ms": 95,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/canva?mode=json",
       "note": null
     },
@@ -2217,7 +2217,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 377,
+      "duration_ms": 1811,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/chainalysis?mode=json",
       "note": null
     },
@@ -2229,7 +2229,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 223,
+      "duration_ms": 8558,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/freshbooks?mode=json",
       "note": null
     },
@@ -2241,7 +2241,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 570,
+      "duration_ms": 179,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/gusto?mode=json",
       "note": null
     },
@@ -2253,7 +2253,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 465,
+      "duration_ms": 206,
       "error": null,
       "note": null
     },
@@ -2265,7 +2265,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 220,
+      "duration_ms": 143,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/hootsuite?mode=json",
       "note": null
     },
@@ -2277,7 +2277,7 @@
       "retrieved": 315,
       "accepted": 96,
       "pages": 1,
-      "duration_ms": 5666,
+      "duration_ms": 1580,
       "error": null,
       "note": null
     },
@@ -2289,7 +2289,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 265,
+      "duration_ms": 160,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/samsara?mode=json",
       "note": null
     },
@@ -2301,7 +2301,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 344,
+      "duration_ms": 82,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/seatgeek?mode=json",
       "note": null
     },
@@ -2313,7 +2313,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 251,
+      "duration_ms": 2310,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/upwork?mode=json",
       "note": null
     },
@@ -2325,7 +2325,7 @@
       "retrieved": 872,
       "accepted": 51,
       "pages": 1,
-      "duration_ms": 14218,
+      "duration_ms": 3086,
       "error": null,
       "note": null
     },
@@ -2337,7 +2337,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 318,
+      "duration_ms": 233,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/yelp?mode=json",
       "note": null
     },
@@ -2349,7 +2349,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 225,
+      "duration_ms": 10728,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://api.lever.co/v0/postings/ecobee?mode=json",
       "note": null
     },
@@ -2358,10 +2358,10 @@
       "family": "public_feeds",
       "tier": "standard",
       "status": "success",
-      "retrieved": 131,
-      "accepted": 131,
+      "retrieved": 128,
+      "accepted": 128,
       "pages": 1,
-      "duration_ms": 289,
+      "duration_ms": 106,
       "error": null,
       "note": null
     },
@@ -2373,7 +2373,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 161,
+      "duration_ms": 118,
       "error": null,
       "note": null
     },
@@ -2382,10 +2382,10 @@
       "family": "public_feeds",
       "tier": "standard",
       "status": "success",
-      "retrieved": 172,
-      "accepted": 172,
+      "retrieved": 171,
+      "accepted": 171,
       "pages": 1,
-      "duration_ms": 170,
+      "duration_ms": 167,
       "error": null,
       "note": null
     },
@@ -2397,7 +2397,7 @@
       "retrieved": 500,
       "accepted": 2,
       "pages": 5,
-      "duration_ms": 3178,
+      "duration_ms": 2801,
       "error": null,
       "note": null
     },
@@ -2409,7 +2409,7 @@
       "retrieved": 395,
       "accepted": 0,
       "pages": 4,
-      "duration_ms": 2358,
+      "duration_ms": 1955,
       "error": null,
       "note": null
     },
@@ -2418,10 +2418,10 @@
       "family": "smartrecruiters",
       "tier": "standard",
       "status": "success",
-      "retrieved": 427,
+      "retrieved": 428,
       "accepted": 29,
       "pages": 5,
-      "duration_ms": 2490,
+      "duration_ms": 2429,
       "error": null,
       "note": null
     },
@@ -2433,7 +2433,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 381,
+      "duration_ms": 301,
       "error": null,
       "note": null
     },
@@ -2445,7 +2445,7 @@
       "retrieved": 1,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 440,
+      "duration_ms": 299,
       "error": null,
       "note": null
     },
@@ -2457,7 +2457,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 362,
+      "duration_ms": 301,
       "error": null,
       "note": null
     },
@@ -2469,7 +2469,7 @@
       "retrieved": 240,
       "accepted": 4,
       "pages": 3,
-      "duration_ms": 1207,
+      "duration_ms": 1146,
       "error": null,
       "note": null
     },
@@ -2481,7 +2481,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 1,
-      "duration_ms": 599,
+      "duration_ms": 319,
       "error": null,
       "note": null
     },
@@ -2493,7 +2493,7 @@
       "retrieved": 30,
       "accepted": 14,
       "pages": 2,
-      "duration_ms": 748,
+      "duration_ms": 1219,
       "error": null,
       "note": null
     },
@@ -2505,7 +2505,7 @@
       "retrieved": 50,
       "accepted": 25,
       "pages": 2,
-      "duration_ms": 819,
+      "duration_ms": 1117,
       "error": null,
       "note": null
     },
@@ -2517,7 +2517,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 348,
+      "duration_ms": 303,
       "error": "HTTPError: 404 Client Error: Not Found for url: https://www.themuse.com/api/public/jobs?page=1&level=Internship",
       "note": null
     },
@@ -2529,7 +2529,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 5547,
+      "duration_ms": 5829,
       "error": "RetryError: HTTPSConnectionPool(host='407etr.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/407etr/407_ETR_Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2541,7 +2541,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 5483,
+      "duration_ms": 5855,
       "error": "RetryError: HTTPSConnectionPool(host='abb.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/abb/external_career_page/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2553,7 +2553,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 5551,
+      "duration_ms": 5795,
       "error": "RetryError: HTTPSConnectionPool(host='bmo.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/bmo/Campus/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2565,7 +2565,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 3973,
+      "duration_ms": 3796,
       "error": "RetryError: HTTPSConnectionPool(host='brookfield.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/brookfield/brookfield/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2577,7 +2577,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 5848,
+      "duration_ms": 5856,
       "error": "RetryError: HTTPSConnectionPool(host='cibc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/cibc/campus/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2589,7 +2589,7 @@
       "retrieved": 71,
       "accepted": 8,
       "pages": 7,
-      "duration_ms": 3159,
+      "duration_ms": 2918,
       "error": null,
       "note": "Targeted Workday queries: intern, student, co-op, summer analyst, summer associate"
     },
@@ -2601,7 +2601,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 4105,
+      "duration_ms": 3782,
       "error": "RetryError: HTTPSConnectionPool(host='comcast.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/comcast/Comcast_Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2613,7 +2613,7 @@
       "retrieved": 242,
       "accepted": 20,
       "pages": 15,
-      "duration_ms": 8966,
+      "duration_ms": 8661,
       "error": null,
       "note": "Targeted Workday queries: intern, student, co-op, summer analyst, summer associate"
     },
@@ -2625,7 +2625,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 5775,
+      "duration_ms": 5749,
       "error": "RetryError: HTTPSConnectionPool(host='harman.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/harman/HARMAN/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2637,7 +2637,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 5605,
+      "duration_ms": 5650,
       "error": "RetryError: HTTPSConnectionPool(host='intactfc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/intactfc/intactfc/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2649,7 +2649,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 6007,
+      "duration_ms": 6009,
       "error": "RetryError: HTTPSConnectionPool(host='interac.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/interac/Interac/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2661,7 +2661,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 5535,
+      "duration_ms": 5737,
       "error": "RetryError: HTTPSConnectionPool(host='manulife.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/manulife/MFCJH_Jobs/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2673,7 +2673,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 6048,
+      "duration_ms": 6063,
       "error": "RetryError: HTTPSConnectionPool(host='mlse.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/mlse/MLSE_Opportunities/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2685,7 +2685,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 5570,
+      "duration_ms": 5790,
       "error": "RetryError: HTTPSConnectionPool(host='mckesson.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/mckesson/External_Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2697,7 +2697,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 5622,
+      "duration_ms": 5656,
       "error": "RetryError: HTTPSConnectionPool(host='olg.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/olg/Careers-Students/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2709,7 +2709,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 5596,
+      "duration_ms": 5618,
       "error": "RetryError: HTTPSConnectionPool(host='omers.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/omers/OMERS_External/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2721,7 +2721,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 5550,
+      "duration_ms": 5707,
       "error": "RetryError: HTTPSConnectionPool(host='otppb.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/otppb/OntarioTeachers_Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2733,7 +2733,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 5443,
+      "duration_ms": 5805,
       "error": "RetryError: HTTPSConnectionPool(host='investpsp.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/investpsp/psp_careers/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2745,7 +2745,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 11363,
+      "duration_ms": 5755,
       "error": "RetryError: HTTPSConnectionPool(host='rbc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/rbc/RBCEARLYTALENT1/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2757,7 +2757,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 4553,
+      "duration_ms": 3776,
       "error": "RetryError: HTTPSConnectionPool(host='spgi.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/spgi/SPGI_Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2769,7 +2769,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 6501,
+      "duration_ms": 6193,
       "error": "RetryError: HTTPSConnectionPool(host='sonyglobal.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/sonyglobal/SonyGlobalCareers/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2781,7 +2781,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 5612,
+      "duration_ms": 5716,
       "error": "RetryError: HTTPSConnectionPool(host='sunlife.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/sunlife/Campus/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2793,7 +2793,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 5505,
+      "duration_ms": 5709,
       "error": "RetryError: HTTPSConnectionPool(host='td.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/td/TD_Bank_Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2805,7 +2805,7 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 5596,
+      "duration_ms": 5732,
       "error": "RetryError: HTTPSConnectionPool(host='tmx.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/tmx/TMX_Careers/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     },
@@ -2817,12 +2817,48 @@
       "retrieved": 0,
       "accepted": 0,
       "pages": 0,
-      "duration_ms": 4005,
+      "duration_ms": 3779,
       "error": "RetryError: HTTPSConnectionPool(host='thomsonreuters.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/thomsonreuters/External_Career_Site/jobs (Caused by ResponseError('too many 429 error responses'))",
       "note": null
     }
   ],
   "errors": [
+    {
+      "source": "Job Bank: All Canadian student jobs — broad scan",
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?fjsf=1&sort=D&fage=45&rows=100&page=5 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=16)\"))"
+    },
+    {
+      "source": "Job Bank: Business and operations student roles",
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?fjsf=1&searchstring=business&sort=D&fage=60&rows=100&page=2 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=16)\"))"
+    },
+    {
+      "source": "Job Bank: Finance and banking student roles",
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?fjsf=1&searchstring=finance&sort=D&fage=60&rows=100&page=2 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=16)\"))"
+    },
+    {
+      "source": "Job Bank: Accounting and tax student roles",
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?fjsf=1&searchstring=accounting&sort=D&fage=60&rows=100&page=2 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=16)\"))"
+    },
+    {
+      "source": "Job Bank: Marketing and commercial student roles",
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?fjsf=1&searchstring=marketing&sort=D&fage=60&rows=100&page=2 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=16)\"))"
+    },
+    {
+      "source": "Job Bank: Human resources student roles",
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?fjsf=1&searchstring=human+resources&sort=D&fage=60&rows=100 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=16)\"))"
+    },
+    {
+      "source": "Job Bank: Procurement and contracts student roles",
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?fjsf=1&searchstring=procurement&sort=D&fage=60&rows=100 (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
+    },
+    {
+      "source": "Job Bank: Insurance and risk student roles",
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?fjsf=1&searchstring=insurance&sort=D&fage=60&rows=100&page=2 (Caused by ProtocolError('Connection aborted.', RemoteDisconnected('Remote end closed connection without response')))"
+    },
+    {
+      "source": "Job Bank: Federal government communications roles for students",
+      "error": "ConnectionError: HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Max retries exceeded with url: /jobsearch/jobsearch?fet=3&searchstring=communications&sort=D&fage=90&rows=100&page=2 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.jobbank.gc.ca', port=443): Read timed out. (read timeout=16)\"))"
+    },
     {
       "source": "GC program: Federal Student Work Experience Program (FSWEP)",
       "error": "ConnectionError: HTTPSConnectionPool(host='www.canada.ca', port=443): Max retries exceeded with url: /en/public-service-commission/jobs/services/recruitment/students/federal-student-work-program.html (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.canada.ca', port=443): Read timed out. (read timeout=16)\"))"
